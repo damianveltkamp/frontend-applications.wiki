@@ -31,3 +31,15 @@ Na het pitchen van mijn concept ben ik verder gegaan met de Angular tutorial en 
 
 ### Sparql
 Om 2 uur kregen we een college over Sparql waarin ons werd uitgelegd hoe we met Sparql data uit de database konden halen. Aan de hand van verschillende voorbeelden werd uitgelegd hoe de syntax werkt en hoe we prefixes konden gebruiken om makkelijker verwijzingen te kunnen maken. 
+
+## 17-10
+Vandaag ben ik thuis aan de slag gegaan met het opzetten van mijn concept website. Ik heb een eerste begin gemaakt met het inzetten van de kaart.
+
+### Google maps API
+Ik begon met het bestuderen van de google maps API, hiervoor heb ik deze [tutorial](https://www.youtube.com/watch?v=Zxf1mnP5zcw) gekeken. Echter kwam ik tijdens het volgen van de tutorial erachter dat er niet meer gratis gebruik gemaakt kon worden van de Google API, er moest een billing account opgezet worden waaraan je je credit card moest koppelen. Google API viel dus voor mij af en ik ben gaan kijken naar een vervangende API.
+
+### Leaflet
+Tijdens het zoeken naar een vervanging voor de Google maps API kwam ik Leaflet tegen, dit zag er veel beloven uit en ik kon met de kennis die ik had opgedaan door het kijken van de Google maps API tutorial en de [Leaflet tutorial](https://leafletjs.com/examples.html) al snel een werkende map met pins en popups maken.
+
+### Github
+Nadat ik de Leaflet map werkend had ging ik aan de slag met het koppelen van mijn locale project met een remote repository op Github. Ik werk al geruime tijd met Github en kon zonder problemen mijn locale project met Github koppelen.
