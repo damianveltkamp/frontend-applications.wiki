@@ -43,3 +43,9 @@ Tijdens het zoeken naar een vervanging voor de Google maps API kwam ik Leaflet t
 
 ### Github
 Nadat ik de Leaflet map werkend had ging ik aan de slag met het koppelen van mijn locale project met een remote repository op Github. Ik werk al geruime tijd met Github en kon zonder problemen mijn locale project met Github koppelen.
+
+### Bitbucket koppelen
+Nadat ik mijn locale project had gekoppeld met mijn Github repository en mijn eerste push had gedaan heb ik mijn repo gekoppeld aan mijn Bitbucket account. Dit heb ik gedaan zodat ik kon werken met SourceTree.
+
+### SourceTree
+Na het koppelen van mijn Github repository met mijn Bitbucket account heb ik mijn Bitbucket gekoppeld aan SourceTree, met SourceTree kan je makkelijk zien welke pushes zijn gedaan, door wie de pushes zijn gedaan en wat er precies gepushed is. SourceTree vind ik een fijn programma mee te werken aangezien ik dit tijdens mijn stage veel heb moeten gebruiken.
