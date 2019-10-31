@@ -49,3 +49,24 @@ Nadat ik mijn locale project had gekoppeld met mijn Github repository en mijn ee
 
 ### SourceTree
 Na het koppelen van mijn Github repository met mijn Bitbucket account heb ik mijn Bitbucket gekoppeld aan SourceTree, met SourceTree kan je makkelijk zien welke pushes zijn gedaan, door wie de pushes zijn gedaan en wat er precies gepushed is. SourceTree vind ik een fijn programma mee te werken aangezien ik dit tijdens mijn stage veel heb moeten gebruiken.
+
+## 18-10
+Voor vandaag is mijn doel om data op te halen uit de API aan de hand van mijn SPRQL query.
+
+### Ophalen van data uit de API
+Ik ben begonnen met het lezen van de code snippet van Laurens waarin hij met het framework Vue data ophaalt uit de API. Deze logica probeerde ik vervolgens toe te passen op het Angular framework. Al snel kwam ik er achter dat het niet hetzelfde werkte als bij Vue, hier kon namelijk de Query opgeslagen worden in een variable en meegegeven worden in de http.get request als parameter, dit werkte niet in Angular.
+
+Iedereen uit de angularities groep liep tegen hetzelfde probleem aan en we besloten om onze krachten te bundelen en samen te zoeken naar een oplossing. Na een tijdje van tegen muren aanlopen hadden we besloten om de query in de API query editor uit te voeren en de results als json terug te laten komen naar de browser, vervolgens hebben we de URL gepakt en die in onze code in de http.get meegegeven.
+
+## 28-10
+Vandaag heb ik geprobeerd om vanuit een lokaal opgeslagen json bestand vectoren weer te geven op mijn leaflet map met behulp van [geojson.io](http://geojson.io/)
+
+### GeoJson
+Met geojson kan je makkelijk vectoren op een map tekenen, hier kan je dus bijvoorbeeld gebieden mee afbakenen. Wanneer je een vector getekend hebt op de kaart krijg je json data terug. Elk puntje dat je hebt gezet is voorzien van een lang & lat en elke vector word meegegeven als "feature".
+
+Na het getekend hebben van een aantal vectoren heb ik een locale file aangemaakt genaamd geojson.json, uit deze file moet ik dus de data gaan fetchen om te kunnen vertonen op mijn leaflet map.
+
+## GeoJson ophalen en verwerken
+De data kon ik ophalen doormiddel van het uitvoeren van een http.get request op het pad waar ik de file had opgeslagen. Deze data moest ik vervolgens opslaan in een array om later te kunnen gebruiken, dit deed ik door voor elke "key" in de "data" de entry te pushen in mijn zojuist aangemaakte array.
+
+Tot zover lukte het mij zonder problemen, wat ik nu moest doen was het loopen door de array. Dit kreeg ik niet voor elkaar en kon ook niet achterhalen waarom ik niet door de array heen kon loopen. In de console log stond namelijk wel data in de array maar wanneer ik iets in mijn for loop wou loggen kwam er geen resultaat.
