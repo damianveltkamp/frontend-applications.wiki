@@ -1,4 +1,4 @@
-# Frontend applications Wiki
+# Logboek
 
 ## 15-10
 In de ochtend een presentatie van Danny gekregen waarin hij blok Tech in 1 uur tijd heeft samengevat, in de presentatie werd uitgelegd waarmee we allemaal gaan werken tijdens de aankomende 6 weken.
