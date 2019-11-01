@@ -70,3 +70,6 @@ Na het getekend hebben van een aantal vectoren heb ik een locale file aangemaakt
 De data kon ik ophalen doormiddel van het uitvoeren van een http.get request op het pad waar ik de file had opgeslagen. Deze data moest ik vervolgens opslaan in een array om later te kunnen gebruiken, dit deed ik door voor elke "key" in de "data" de entry te pushen in mijn zojuist aangemaakte array.
 
 Tot zover lukte het mij zonder problemen, wat ik nu moest doen was het loopen door de array. Dit kreeg ik niet voor elkaar en kon ook niet achterhalen waarom ik niet door de array heen kon loopen. In de console log stond namelijk wel data in de array maar wanneer ik iets in mijn for loop wou loggen kwam er geen resultaat.
+
+## 29-10
+Vandaag ben ik ziek uit bed gestapt, ik heb geprobeerd om de data die ik ophaal met mn SPRQL query te verwerken maar ik kreeg vandaag niks voor elkaar. Morgen moet ik dus wat werk gaan inhalen.
