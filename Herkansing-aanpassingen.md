@@ -102,3 +102,24 @@ Het overview html component wordt aan de hand van de de *ngFor functionaliteit g
     </div>
 </div>
 ```
+
+## Juiste data ophalen
+
+```javascript
+getApiUrl(route) {
+        // Switch om te kijken welke data opgehaald moet worden
+        switch(route) {
+            case 'bali':
+                this.api_url = 'https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-26/sparql?default-graph-uri=&query=%23%2B+summary%3A+Get+all+photo%27s+from+%22Indonesia%22.%0D%0A%23%2B+endpoint%3A+https%3A%2F%2Fapi.data.netwerkdigitaalerfgoed.nl%2Fdatasets%2Fivo%2FNMVW%2Fservices%2FNMVW%2Fsparql%0D%0A%0D%0APREFIX+dc%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%3E%0D%0APREFIX+dct%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0D%0APREFIX+foaf%3A+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0A%0D%0ASELECT+%3Fcho+%3Ftitle+%3FplaceName+%3Ftype+%3Fimageurl+WHERE+%7B%0D%0A+++%09%3Chttps%3A%2F%2Fhdl.handle.net%2F20.500.11840%2Ftermmaster20868%3E+skos%3Anarrower*+%3Fplace+.%0D%0A+++%09%3Fplace+skos%3AprefLabel+%3FplaceName+.%0D%0A%0D%0A%09VALUES+%3Ftype+%7B+%22Foto%22+%22foto%22+%22Negatief%22+%22negatief%22+%22Glasnegatief%22+%22glasnegatief%22+%22Dia%22+%22dia%22+%22Kleurendia%22+%22kleurendia%22+%22Lichtbeeld%22+%22lichtbeeld%22%7D%0D%0A%0D%0A+++%09%3Fcho+dct%3Aspatial+%3Fplace+%3B%0D%0A++++++++dc%3Atype+%3Ftype+%3B%0D%0A++++++++dc%3Atitle+%3Ftitle+%3B%0D%0A++foaf%3Adepiction+%3Fimageurl+.%0D%0A+++%09FILTER+langMatches%28lang%28%3Ftitle%29%2C+%22ned%22%29%0D%0A%0D%0A%7D+LIMIT+10&format=application%2Fsparql-results%2Bjson&timeout=0&debug=on'
+                break;
+          case 'lombok':
+            this.api_url = 'https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-26/sparql?default-graph-uri=&query=%23%2B+summary%3A+Get+all+photo%27s+from+%22Indonesia%22.%0D%0A%23%2B+endpoint%3A+https%3A%2F%2Fapi.data.netwerkdigitaalerfgoed.nl%2Fdatasets%2Fivo%2FNMVW%2Fservices%2FNMVW%2Fsparql%0D%0A%0D%0APREFIX+dc%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%3E%0D%0APREFIX+dct%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0D%0APREFIX+foaf%3A+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0A%0D%0ASELECT+%3Fcho+%3Ftitle+%3FplaceName+%3Ftype+%3Fimageurl+WHERE+%7B%0D%0A+++%09%3Chttps%3A%2F%2Fhdl.handle.net%2F20.500.11840%2Ftermmaster7358%3E+skos%3Anarrower*+%3Fplace+.%0D%0A+++%09%3Fplace+skos%3AprefLabel+%3FplaceName+.%0D%0A%0D%0A%09VALUES+%3Ftype+%7B+%22Foto%22+%22foto%22+%22Negatief%22+%22negatief%22+%22Glasnegatief%22+%22glasnegatief%22+%22Dia%22+%22dia%22+%22Kleurendia%22+%22kleurendia%22+%22Lichtbeeld%22+%22lichtbeeld%22%7D%0D%0A%0D%0A+++%09%3Fcho+dct%3Aspatial+%3Fplace+%3B%0D%0A++++++++dc%3Atype+%3Ftype+%3B%0D%0A++++++++dc%3Atitle+%3Ftitle+%3B%0D%0A++foaf%3Adepiction+%3Fimageurl+.%0D%0A+++%09FILTER+langMatches%28lang%28%3Ftitle%29%2C+%22ned%22%29%0D%0A%0D%0A%7D+LIMIT+10&format=application%2Fsparql-results%2Bjson&timeout=0&debug=on'
+            break;
+          case 'sumbawa':
+            this.api_url = 'https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-26/sparql?default-graph-uri=&query=%23%2B+summary%3A+Get+all+photo%27s+from+%22Indonesia%22.%0D%0A%23%2B+endpoint%3A+https%3A%2F%2Fapi.data.netwerkdigitaalerfgoed.nl%2Fdatasets%2Fivo%2FNMVW%2Fservices%2FNMVW%2Fsparql%0D%0A%0D%0APREFIX+dc%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%3E%0D%0APREFIX+dct%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0D%0APREFIX+foaf%3A+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0A%0D%0ASELECT+%3Fcho+%3Ftitle+%3FplaceName+%3Ftype+%3Fimageurl+WHERE+%7B%0D%0A+++%09%3Chttps%3A%2F%2Fhdl.handle.net%2F20.500.11840%2Ftermmaster7367%3E+skos%3Anarrower*+%3Fplace+.%0D%0A+++%09%3Fplace+skos%3AprefLabel+%3FplaceName+.%0D%0A%0D%0A%09VALUES+%3Ftype+%7B+%22Foto%22+%22foto%22+%22Negatief%22+%22negatief%22+%22Glasnegatief%22+%22glasnegatief%22+%22Dia%22+%22dia%22+%22Kleurendia%22+%22kleurendia%22+%22Lichtbeeld%22+%22lichtbeeld%22%7D%0D%0A%0D%0A+++%09%3Fcho+dct%3Aspatial+%3Fplace+%3B%0D%0A++++++++dc%3Atype+%3Ftype+%3B%0D%0A++++++++dc%3Atitle+%3Ftitle+%3B%0D%0A++foaf%3Adepiction+%3Fimageurl+.%0D%0A+++%09FILTER+langMatches%28lang%28%3Ftitle%29%2C+%22ned%22%29%0D%0A%0D%0A%7D+LIMIT+10&format=application%2Fsparql-results%2Bjson&timeout=0&debug=on'
+            break;
+            default:
+                break;
+        }
+    }
+```
