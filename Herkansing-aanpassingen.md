@@ -79,3 +79,26 @@ const responsiveSlider = () => {
   }
 };
 ```
+## Overview html component
+Het overview html component wordt aan de hand van de de *ngFor functionaliteit gevuld met data. ngFor gaat voor elk data punt in output een overview--carousel--item div aanmaken met daarin de item.imageurl.value om de afbeelding te laten zien en de title item.title.value
+```html
+<div class="overview overview--overlay">
+    <div class="overview--close">
+        <a href=""></a>
+    </div>
+    <div id= "overview--carousel" class="overview--carousel">
+        <div id="overview--carousel--items" class="overview--carousel--items">
+            <div class="overview--carousel--item" *ngFor="let item of output">
+                <h2>{{item.title.value}}</h2>
+                <img src="{{item.imageurl.value}}">
+            </div>
+        </div>
+        <div class="overview--carousel--controlers">
+          <ul id="prev"><li>prev</li></ul>
+          <ul id="item-amount">
+          </ul>
+          <ul id="next"><li>next</li></ul>
+        </div>
+    </div>
+</div>
+```
