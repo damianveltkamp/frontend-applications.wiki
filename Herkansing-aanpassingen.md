@@ -104,9 +104,14 @@ Het overview html component wordt aan de hand van de de *ngFor functionaliteit g
 ```
 
 ## Juiste data ophalen
-
+Om de juiste data op te halen gebruik ik een splitRouterString functie die uit de url de string split op nation= en alleen de value terug geeft. Deze gebruik ik vervolgens in de getApiUrl in een switch om te bepalen welke url ik moet aanspreken om de juiste data op te halen.
 ```javascript
-getApiUrl(route) {
+    splitRouterString() {
+        let split_router_url = this.router.url.split('nation=');
+        let nation = split_router_url[1];
+        return nation;
+    }
+    getApiUrl(route) {
         // Switch om te kijken welke data opgehaald moet worden
         switch(route) {
             case 'bali':
